@@ -2,3 +2,14 @@
 __pycache__/
 Thumbs.db
 .DS_Store
+
+# секреты: настоящий .env никогда не коммитим, в репо только .env.example
+.env
+.env.local
+
+# сборка Go (make build)
+bin/
+
+# фронт
+node_modules/
+frontend/dist/

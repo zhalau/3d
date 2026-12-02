@@ -1,0 +1,15 @@
+# Go-образу не нужны фронт, 3D-модели, история git и секреты
+.git
+frontend
+.env
+.env.*
+!.env.example
+*.blend
+*.blend[0-9]*
+*.fbx
+*.obj
+*.glb
+*.stl
+*.psd
+*.exr
+*.hdr
